@@ -107,3 +107,29 @@ function goToSlide(index) {
     showSlide(index);
 
 }
+// Add to script.js
+const themeToggle = document.getElementById('themeToggle');
+const htmlElement = document.documentElement;
+
+// Check for saved theme preference or default to dark
+const currentTheme = localStorage.getItem('theme') || 'dark';
+htmlElement.setAttribute('data-theme', currentTheme);
+if (currentTheme === 'light') {
+    document.body.classList.add('light-theme');
+    themeToggle.querySelector('.theme-icon').textContent = '🌙';
+}
+
+// Toggle theme
+themeToggle.addEventListener('click', () => {
+    const theme = document.body.classList.contains('light-theme') ? 'dark' : 'light';
+    
+    if (theme === 'light') {
+        document.body.classList.add('light-theme');
+        themeToggle.querySelector('.theme-icon').textContent = '🌙';
+    } else {
+        document.body.classList.remove('light-theme');
+        themeToggle.querySelector('.theme-icon').textContent = '☀️';
+    }
+    
+    localStorage.setItem('theme', theme);
+});

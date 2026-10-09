@@ -24,6 +24,9 @@
             <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
+<button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+<span class="theme-icon">☀️</span>
+</button>
         </nav>
 
         <div class="hero-label">
@@ -71,26 +74,21 @@
 
     </div>
 
-    <button class="prev" onclick="changeSlide(-1)">
+    <button class="slide-btn slide-btn-prev" onclick="changeSlide(-1)">
         ←
     </button>
 
-    <button class="next" onclick="changeSlide(1)">
+    <button class="slide-btn slide-btn-next" onclick="changeSlide(1)">
         →
     </button>
 
     <div class="slide-dots">
-
         <button onclick="goToSlide(0)" class="dot active"></button>
-
         <button onclick="goToSlide(1)" class="dot"></button>
-
         <button onclick="goToSlide(2)" class="dot"></button>
-
     </div>
 
 </div>
-
     </div>
 
 
